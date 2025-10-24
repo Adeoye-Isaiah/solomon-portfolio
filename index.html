@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Solomon Isaiah — Data Analyst</title>
+
+  <!-- Inter font (tech/data vibe) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Power BI • SQL • Excel • Data Analytics Portfolio — Solomon Isaiah">
+
+  <style>
+    :root{
+      --bg:#0f1113;        /* dark background */
+      --card:#151718;
+      --muted:#9aa3ad;
+      --accent:#2b6fb3;    /* blue/gray corporate accent */
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      --maxw:1100px;
+      --ff: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--ff);
+      background:linear-gradient(180deg,var(--bg) 0%, #0b0c0d 100%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:28px;}
+
+    /* Header / Nav */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      margin-bottom:28px;
+    }
+    .brand{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .avatar{
+      width:76px;height:76px;border-radius:10px;background:linear-gradient(180deg,#0b0c0d,#1a1c1d);
+      display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden;
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{font-size:20px;margin:0;font-weight:700}
+    .tagline{font-size:13px;color:var(--muted);margin-top:4px}
+
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      margin-left:18px;
+      font-weight:500;
+      font-size:14px;
+    }
+    nav a:hover{color:var(--accent)}
+
+    /* Hero */
+    .hero{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:28px;
+      display:flex;
+      gap:28px;
+      align-items:center;
+      margin-bottom:28px;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .hero-left{flex:1;min-width:0}
+    .hero-right{width:260px;flex-shrink:0}
+    .headline{font-size:18px;color:#ffffff;margin:0 0 8px 0;font-weight:600}
+    .intro{color:var(--muted);margin:0 0 16px 0}
+    .cta{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:10px;
+      background:linear-gradient(90deg,var(--accent), #2f83d5);
+      color:white;
+      font-weight:600;
+      text-decoration:none;
+      box-shadow:0 6px 18px rgba(43,111,179,0.12);
+    }
+
+    /* Sections */
+    section{margin:28px 0;padding:0}
+    h2.section-title{font-size:16px;margin:0 0 12px 0;color:#eaf3ff;font-weight:700}
+    .lead{color:var(--muted);margin-bottom:12px}
+
+    /* Projects grid / cards */
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:16px;
+      border:1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+    .screenshot{
+      width:100%;
+      height:180px;
+      border-radius:8px;
+      background:linear-gradient(90deg,#0b0c0d,#101214);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--muted);
+      font-size:13px;
+      margin-bottom:12px;
+      border:1px dashed rgba(255,255,255,0.04);
+    }
+
+    .meta{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}
+    .meta .pill{padding:6px 8px;border-radius:8px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)}
+    .card h3{margin:0 0 8px 0;font-size:15px}
+    .card p{color:var(--muted);margin:0 0 10px 0;font-size:14px}
+
+    .section-sub{font-weight:600;color:#dbeefd;margin:8px 0 6px 0}
+    .small{font-size:13px;color:var(--muted)}
+
+    footer{
+      margin-top:34px;
+      padding-top:22px;border-top:1px solid rgba(255,255,255,0.03);
+      color:var(--muted);font-size:14px;
+      display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+    }
+
+    /* Smooth scrolling */
+    html { scroll-behavior: smooth; }
+
+    /* Responsive tweaks */
+    @media (max-width:720px){
+      .hero{flex-direction:column}
+      .hero-right{width:100%}
+      .avatar{width:64px;height:64px}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">
+          <!-- Replace assets/hero-placeholder.jpg with your portrait later -->
+          <img src="assets/hero-placeholder.jpg" alt="Portrait placeholder">
+        </div>
+        <div>
+          <h1>Solomon Isaiah — Data Analyst</h1>
+          <div class="tagline">Power BI • SQL • Excel • Data Analytics Portfolio</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-left">
+        <div class="headline">Data Analyst — Power BI | SQL | Excel</div>
+        <p class="intro">I build interactive dashboards and convert raw data into actionable business insights.</p>
+        <a class="cta" href="#projects">View Projects</a>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <!-- decorative / placeholder image box; replace with real image -->
+        <div style="background:linear-gradient(135deg,#0b0c0d,#101214);border-radius:10px;padding:12px;border:1px solid rgba(255,255,255,0.03)">
+          <div style="width:100%;height:160px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted);background:linear-gradient(180deg,#071015,#0b1015);">
+            <div style="text-align:center;font-size:13px">[Hero image placeholder]<br><span style="color:var(--muted);font-size:12px">Replace: assets/hero-placeholder.jpg</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" aria-label="About">
+      <h2 class="section-title">About</h2>
+      <p class="lead">I design dashboards and analyses with a focus on retail & e-commerce metrics: revenue, conversion, SKU profitability and inventory optimization. My goal is to turn business questions into clear visual stories and measurable recommendations.</p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" aria-label="Projects">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="small">Each project below includes a short overview, approach, insights, and a placeholder for screenshots of the actual Power BI report.</p>
+
+      <div class="projects-grid" role="list">
+
+        <!-- Project 1 -->
+        <article class="card" role="listitem" aria-labelledby="p1-title">
+          <div class="screenshot" aria-hidden="true">
+            <!-- Replace with actual screenshot image: assets/project1.png -->
+            [Insert Screenshot Placeholder Here]
+          </div>
+
+          <div class="meta">
+            <div class="pill">Industry: Retail</div>
+            <div class="pill">Tool: Power BI</div>
+            <div class="pill">Focus: Sales KPIs</div>
+          </div>
+
+          <h3 id="p1-title">1. Retail Sales Performance Dashboard</h3>
+          <p><strong>Overview</strong> — Tracks monthly revenue, units sold, and profitability across regions and product categories to evaluate store-level and national sales performance.</p>
+
+          <div class="section-sub">Business Problem</div>
+          <p class="small">Need visibility into regional performance to prioritise promotions and resource allocation.</p>
+
+          <div class="section-sub">Data & Methods</div>
+          <p class="small">POS transactions (monthly), product master, and store hierarchy. Modeled with DAX measures for Revenue, Units Sold, Margin % and YoY comparisons.</p>
+
+          <div class="section-sub">Key Insights</div>
+          <p class="small">Western region highest revenue but declining growth; top 10% SKUs contribute ~62% of revenue.</p>
+
+          <div class="section-sub">Business Impact</div>
+          <p class="small">Informed reallocation of promotional spend and SKU optimisation — improving regional sales balance within one quarter.</p>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card" role="listitem" aria-labelledby="p2-title">
+          <div class="screenshot" aria-hidden="true">
+            <!-- Replace with actual screenshot image: assets/project2.png -->
+            [Insert Screenshot Placeholder Here]
+          </div>
+
+          <div class="meta">
+            <div class="pill">Industry: E-Commerce</div>
+            <div class="pill">Tool: Power BI</div>
+            <div class="pill">Focus: Conversion Funnel</div>
+          </div>
+
+          <h3 id="p2-title">2. E-Commerce Customer Behaviour & Conversion Analysis</h3>
+          <p><strong>Overview</strong> — Analyses traffic sources, funnel drop-off, and repeat purchase behaviour to identify friction and retention opportunities.</p>
+
+          <div class="section-sub">Business Problem</div>
+          <p class="small">Low checkout conversions despite healthy traffic.</p>
+
+          <div class="section-sub">Data & Methods</div>
+          <p class="small">Web analytics (sessions, channels), order data, and cohort analysis. Funnel visualization: visits → add-to-cart → checkout → purchase.</p>
+
+          <div class="section-sub">Key Insights</div>
+          <p class="small">Mobile users had significantly higher bounce rates and lower conversion; paid social drove traffic with poor completion rates.</p>
+
+          <div class="section-sub">Business Impact</div>
+          <p class="small">Led to mobile checkout improvements and targeted ad reallocation; later rollout of loyalty initiatives improved retention.</p>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card" role="listitem" aria-labelledby="p3-title">
+          <div class="screenshot" aria-hidden="true">
+            <!-- Replace with actual screenshot image: assets/project3.png -->
+            [Insert Screenshot Placeholder Here]
+          </div>
+
+          <div class="meta">
+            <div class="pill">Industry: Retail</div>
+            <div class="pill">Tool: Power BI</div>
+            <div class="pill">Focus: Profitability & Inventory</div>
+          </div>
+
+          <h3 id="p3-title">3. Product Profitability & Inventory Optimization</h3>
+          <p><strong>Overview</strong> — Identifies top-performing SKUs, stockout risk, and margin by product to guide pricing and reorder decisions.</p>
+
+          <div class="section-sub">Business Problem</div>
+          <p class="small">Frequent stockouts on best sellers and excess inventory on low-movers.</p>
+
+          <div class="section-sub">Data & Methods</div>
+          <p class="small">Sales, cost, and inventory snapshots. Calculated gross margin per SKU and days of inventory on hand to prioritise reorder rules.</p>
+
+          <div class="section-sub">Key Insights</div>
+          <p class="small">18% of SKUs drove ~70% of profit; over 200 slow movers tying up capital.</p>
+
+          <div class="section-sub">Business Impact</div>
+          <p class="small">Redesigned reorder policy and phased out dead stock; improved working capital and margins.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-label="Contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="lead">I'm available for data analyst roles, freelance BI projects, or collaborations.</p>
+
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+        <div style="min-width:220px">
+          <div style="color:var(--muted);font-size:13px">Email</div>
+          <div style="font-weight:600">your-email-here@example.com</div>
+        </div>
+        <div style="min-width:220px">
+          <div style="color:var(--muted);font-size:13px">LinkedIn</div>
+          <div style="font-weight:600"><a href="https://linkedin.com/in/your-link" style="color:var(--accent);text-decoration:none">linkedin.com/in/your-link</a></div>
+        </div>
+        <div style="min-width:220px">
+          <div style="color:var(--muted);font-size:13px">GitHub</div>
+          <div style="font-weight:600"><a href="https://github.com/your-username" style="color:var(--accent);text-decoration:none">github.com/your-username</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div>&copy; <span id="year"></span> Solomon Isaiah — Data Analyst</div>
+      <div class="small">Built with GitHub Pages • Theme: minimal dark • Replace placeholder images in <code>assets/</code></div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Insert current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Optional: smooth scroll offset for mobile browsers (already using CSS scroll-behavior)
+  </script>
+</body>
+</html>
